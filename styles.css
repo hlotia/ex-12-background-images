@@ -1,0 +1,131 @@
+body, h1, h2, p{
+    margin: 0;
+    padding: 0;
+}
+
+h2 {
+font-family: "tt-travels-next", sans-serif;
+    font-weight: 800;
+    font-style: normal;
+}
+
+p{
+  font-family: "Faculty Glyphic", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1.5;
+  margin-bottom: 8px;
+  margin-top: 8px;
+}
+
+
+body{
+    background-color: rgb(252, 151, 115);
+    background-image: url("moroccan-flower-dark.webp");
+    background-attachment: fixed;
+}
+
+
+.header{
+    background-color: rgb(61, 89, 146);
+}
+
+.header-text{
+    font-family: "tt-travels-next", sans-serif;
+        font-weight: 800;
+        font-style: normal;
+    display: flex;
+    justify-content: center;
+    padding-top: 20px;
+    color: rgb(242, 236, 228);
+}
+
+.nav{
+    list-style: none;
+    padding: 0;
+    display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+
+    color: rgb(242, 236, 228);
+    font-family: "Faculty Glyphic", sans-serif;
+        font-weight: 400;
+    font-style: normal;
+}
+
+.navpill{
+    padding: 10px 24px;
+    border: 2px solid rgb(242, 236, 228);   /* the circle/oval outline */
+    border-radius: 999px;     /* makes it a pill shape */
+    display: inline-block;
+}
+
+.tab-link{
+    text-decoration: none;
+    color: rgb(242, 236, 228);
+}
+
+.hero{
+    text-align: center;
+    color: rgb(187, 24, 57);
+    font-family: "Faculty Glyphic", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+
+    text-transform: uppercase;
+
+    background-image: url("sergey-pesterev-i-P1lmY_e1w-unsplash.jpg");
+    background-size: cover;
+    min-height: 400px;
+    display: flex;
+        align-items: center;
+        justify-content: center;
+    border-top: 10px solid rgb(187, 24, 57);
+    border-bottom: 10px solid rgb(187, 24, 57);
+    letter-spacing: 10px;
+    
+}
+
+
+main{
+    margin: 0 auto;
+    max-width: 600px;
+    margin-top: 60px;
+}
+.article{
+    background-color: rgb(242, 236, 228);
+    padding: 15px;
+    margin-bottom: 15px;
+    color: rgb(61, 89, 146);
+}
+
+.subhead-article{
+    color: rgb(187, 24, 57);
+    border-bottom: 2px dotted rgb(61, 89, 146);
+    padding-bottom: 10px;
+    width: 100%;
+    display: block;
+    margin-bottom: 25px;
+}
+
+.codepill{
+    background-color: rgb(187, 24, 57);
+    color: rgb(242, 236, 228);
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 8px;
+    font-family: monospace;
+    font-size: 12px;
+}
+
+.aside{
+    color: rgb(242, 236, 228);
+    background-color: rgb(187, 24, 57);
+    padding: 15px;
+    border-left: 5px solid rgb(242, 236, 228);
+}
+
+footer{
+    height: 2000px;
+}
